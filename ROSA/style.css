@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #f8a8b4;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+  background: linear-gradient(180deg, #f8a8b4 0%, #f06292 100%);
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 8vw;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.logo {
+  width: 100px; 
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+
+/* --------------- CARD --------------- */
+.palestra-card {
+  background-color: #fbd6de;
+  border-radius: 15px;
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #b3004b;
+}
+
+.card-top h2 {
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.card-top span {
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+.localizacao {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.tag {
+  background: #d4145a;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.rosa-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.card-texto {
+  color: #b3004b;
+  text-align: center;
+  margin: 10px 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.hora {
+  background: #d4145a;
+  color: white;
+  border-radius: 6px;
+  padding: 6px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ---------------- CONTEÚDO ---------------- */
+.conteudo {
+  background: #fcbcd0;
+  color: white;
+  padding: 40px 20px;
+}
+
+.conteudo h2 {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.conteudo p, .conteudo li {
+  color: white;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.importancia ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.importancia li {
+  margin-bottom: 10px;
+}
+
+.icones {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.icone {
+  background: #fcd2de;
+  border-radius: 12px;
+  width: 150px;
+  text-align: center;
+  padding: 15px;
+  color: #b3004b;
+}
+
+.icone img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.icone p {
+  font-weight: 700;
+}
+
+/* ---------------- RESPONSIVO ---------------- */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 12vw;
+  }
+  .palestra-card {
+    width: 90%;
+  }
+  .icones {
+    gap: 15px;
+  }
+}
